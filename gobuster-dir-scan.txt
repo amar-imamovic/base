@@ -1,0 +1,7 @@
+_uploaded           [36m (Status: 301)[0m [Size: 318][34m [--> http://10.129.95.184/_uploaded/][0m
+.htaccess           [33m (Status: 403)[0m [Size: 278]
+.htpasswd           [33m (Status: 403)[0m [Size: 278]
+assets              [36m (Status: 301)[0m [Size: 315][34m [--> http://10.129.95.184/assets/][0m
+forms               [36m (Status: 301)[0m [Size: 314][34m [--> http://10.129.95.184/forms/][0m
+login               [36m (Status: 301)[0m [Size: 314][34m [--> http://10.129.95.184/login/][0m
+server-status       [33m (Status: 403)[0m [Size: 278]

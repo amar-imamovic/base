@@ -1,0 +1,6 @@
+login               [36m (Status: 301)[0m [Size: 314][34m [--> http://10.129.95.184/login/][0m
+assets              [36m (Status: 301)[0m [Size: 315][34m [--> http://10.129.95.184/assets/][0m
+forms               [36m (Status: 301)[0m [Size: 314][34m [--> http://10.129.95.184/forms/][0m
+upload.php          [36m (Status: 302)[0m [Size: 0][34m [--> /login/login.php][0m
+logout.php          [36m (Status: 302)[0m [Size: 0][34m [--> /login.php][0m
+server-status       [33m (Status: 403)[0m [Size: 278]
